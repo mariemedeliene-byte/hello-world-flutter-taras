@@ -36,13 +36,11 @@ flutter run
 
 ## Скриншоти
 
-Скриншоти додаються в каталог `docs/`:
+Скриншоти лежать у каталозі `docs/`. Знімки зроблено на Windows-ПК: `flutter doctor -v` у консолі, застосунок запущено командою `flutter run -d chrome` і знято вікно Chrome. Android-емулятора й фізичного пристрою на цьому ПК немає, тому знімків з емулятора чи пристрою тут немає.
 
-| flutter doctor | Емулятор | Пристрій |
+| flutter doctor -v | Застосунок (Chrome) | Після натискання кнопки |
 |---|---|---|
-| ![flutter doctor](docs/flutter-doctor.png) | ![емулятор](docs/emulator.png) | ![пристрій](docs/device.png) |
-
-> TODO: додати файли `docs/flutter-doctor.png`, `docs/emulator.png`, `docs/device.png`.
+| ![flutter doctor](docs/flutter-doctor.png) | ![застосунок](docs/app-chrome.png) | ![після натискання](docs/app-chrome-after-click.png) |
 
 ## Труднощі та їх розв'язання
 
